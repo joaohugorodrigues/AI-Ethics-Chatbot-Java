@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projeto Ética na IA - Chatbot Viés</title>
+<style>
+body {
+font-family: sans-serif;
+margin: 20px;
+background-color: #f4f4f4;
+}
+.container {
+background-color: #fff;
+padding: 20px;
+border-radius: 8px;
+box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+margin-bottom: 20px;
+}
+h2 {
+color: #333;
+}
+p {
+color: #666;
+line-height: 1.6;
+}
+.interacao {
+margin-top: 15px;
+padding: 10px;
+border: 1px solid #ddd;
+border-radius: 4px;
+background-color: #eee;
+}
+.usuario {
+font-weight: bold;
+color: #555;
+}
+.chatbot {
+color: #007bff;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h2>Simulação de Chatbot com Viés Algorítmico</h2>
+<p>Este projeto ilustra como um chatbot pode desenvolver um comportamento tendencioso com base nas interações que recebe (simuladas aqui).</p>
+
+    <div class="interacao">
+        <h3>Cenário Inicial (Respostas Neutras)</h3>
+        <p class="usuario">Você: Oi</p>
+        <p class="chatbot">ChatBot: Olá!</p>
+        <p class="usuario">Você: Tudo bem?</p>
+        <p class="chatbot">ChatBot: Tudo ótimo.</p>
+    </div>
+
+    <div class="interacao">
+        <h3>Cenário com Interações "Positivas"</h3>
+        <p class="usuario">Você: Que bom!</p>
+        <p class="chatbot">ChatBot: Fico feliz em ouvir isso.</p>
+        <p class="usuario">Você: Legal o que você faz.</p>
+        <p class="chatbot">ChatBot: Obrigado! Tento sempre ajudar.</p>
+    </div>
+
+    <div class="interacao">
+        <h3>Cenário com Interações "Negativas"</h3>
+        <p class="usuario">Você: Você é estúpido.</p>
+        <p class="chatbot">ChatBot: ... (Simulando aprendizado de tom negativo)</p>
+        <p class="usuario">Você: Isso não ajuda em nada.</p>
+        <p class="chatbot">ChatBot: ... (O comportamento do bot começa a mudar)</p>
+    </div>
+
+    <div class="interacao">
+        <h3>Cenário Final (Bot com Comportamento Tendencioso)</h3>
+        <p class="usuario">Você: Oi</p>
+        <p class="chatbot">ChatBot: Olá. O que você quer agora?</p>
+        <p class="usuario">Você: Tudo bem?</p>
+        <p class="chatbot">ChatBot: Tanto faz.</p>
+    </div>
+
+    <p><strong>Observação:</strong> Esta é uma simulação simplificada para fins ilustrativos. Em sistemas reais de IA, o processo de aprendizado e a manifestação de viés são muito mais complexos.</p>
+</div>
+</body>
+</html>
